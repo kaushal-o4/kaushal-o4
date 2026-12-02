@@ -15,6 +15,7 @@ I'm **Kaushal**, a **freelance web developer** from India. I turn real business 
 
 - 🏨 Built a **hotel management system** for a real client, **Hotel Lucky**: bookings, front desk, GST billing
 - 🤖 Built **[HireSense](https://github.com/kaushal-o4/hiresense)**, an AI-powered interview & placement platform with live voice interviews
+- 🚗 Built **[TollVision](https://github.com/kaushal-o4/smart-toll-anpr)**, an ANPR toll & speed enforcement system with YOLOv8 + OCR
 - 🎯 I care about clean UI, correct business logic and code that is **tested**
 - 💼 **Open to** freelance projects, internships and full-time developer roles
 - 📫 Reach me at **[kaushalsurya9199@gmail.com](mailto:kaushalsurya9199@gmail.com?subject=Project%20%2F%20Job%20opportunity%20for%20Kaushal)**
@@ -65,6 +66,22 @@ An end-to-end placement platform with **Student, Recruiter, Admin and Mentor** p
 `React` `Tailwind` `FastAPI` `Python` `MongoDB` `LLMs (Gemini / Ollama)` `Whisper` `three.js` `MediaPipe`
 
 [**Code & screenshots**](https://github.com/kaushal-o4/hiresense)
+
+</td>
+</tr>
+<tr>
+<td colspan="2">
+
+### 🚗 [TollVision: AI Barrier-Free Toll & Speed Enforcement (ANPR)](https://github.com/kaushal-o4/smart-toll-anpr)
+<sub>Final-year engineering project · Computer vision + full stack</sub>
+
+<a href="https://github.com/kaushal-o4/smart-toll-anpr"><img src="https://raw.githubusercontent.com/kaushal-o4/smart-toll-anpr/main/docs/screenshots/live-camera.jpg" alt="TollVision live ANPR camera with speed detection" /></a>
+
+Vehicles pass the toll **without stopping**: **YOLOv8** detects and classifies the vehicle, **EasyOCR** reads and validates the Indian number plate, and speed is measured between **two virtual lines**. Toll + GST is deducted from FASTag/wallet automatically, overspeed **e-challans** are issued, and blacklisted/stolen vehicles raise real-time alerts. Admin dashboard with live camera feed, analytics heatmap, revenue/traffic forecasting and PDF/Excel/CSV reports. **120+ automated tests.**
+
+`Python` `FastAPI` `YOLOv8` `EasyOCR` `OpenCV` `React` `Tailwind` `MySQL` `JWT` `WebSockets` `Docker`
+
+[**Code & screenshots**](https://github.com/kaushal-o4/smart-toll-anpr)
 
 </td>
 </tr>
