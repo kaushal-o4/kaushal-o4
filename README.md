@@ -16,6 +16,7 @@ I'm **Kaushal**, a **freelance web developer** from India. I turn real business 
 - 🏨 Built a **hotel management system** for a real client, **Hotel Lucky**: bookings, front desk, GST billing
 - 🤖 Built **[HireSense](https://github.com/kaushal-o4/hiresense)**, an AI-powered interview & placement platform with live voice interviews
 - 🚗 Built **[TollVision](https://github.com/kaushal-o4/smart-toll-anpr)**, an ANPR toll & speed enforcement system with YOLOv8 + OCR
+- 📈 Built **[TradeLens](https://github.com/kaushal-o4/tradelens)**, a live crypto, gold & forex analysis app with a pro trading desk and an AI copilot
 - 🎯 I care about clean UI, correct business logic and code that is **tested**
 - 💼 **Open to** freelance projects, internships and full-time developer roles
 - 📫 Reach me at **[kaushalsurya9199@gmail.com](mailto:kaushalsurya9199@gmail.com?subject=Project%20%2F%20Job%20opportunity%20for%20Kaushal)**
@@ -82,6 +83,22 @@ Vehicles pass the toll **without stopping**: **YOLOv8** detects and classifies t
 `Python` `FastAPI` `YOLOv8` `EasyOCR` `OpenCV` `React` `Tailwind` `MySQL` `JWT` `WebSockets` `Docker`
 
 [**Code & screenshots**](https://github.com/kaushal-o4/smart-toll-anpr)
+
+</td>
+</tr>
+<tr>
+<td colspan="2">
+
+### 📈 [TradeLens: Live Crypto, Gold & Forex Analysis](https://github.com/kaushal-o4/tradelens)
+<sub>Personal project · Real-time trading tool</sub>
+
+<a href="https://github.com/kaushal-o4/tradelens"><img src="https://raw.githubusercontent.com/kaushal-o4/tradelens/main/docs/home.png" alt="TradeLens home with live BTC verdict and chart" /></a>
+
+One call per market and timeframe (**LONG, SHORT or WAIT**) with entry, stop and targets, blended from **four lanes**: technicals, futures flow, news sentiment and macro. Every call shows its own **walk-forward track record**. Includes a **pro desk** (live liquidations from WebSocket streams, liquidation heatmap, order-book walls, CVD and open interest, whale trades, options max pain, economic calendar), a **plain-English strategy backtester**, a trade journal, Telegram alerts and a **Claude-powered copilot**. Covers crypto, **XAUUSD** and FX majors from 5m to 1d.
+
+`Node.js` `JavaScript` `WebSockets` `Lightweight Charts` `D3` `Claude API` `Binance / Deribit APIs`
+
+[**Code & screenshots**](https://github.com/kaushal-o4/tradelens)
 
 </td>
 </tr>
